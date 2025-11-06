@@ -1,0 +1,22 @@
+{
+  "name": "online-voting-system-mini",
+  "version": "1.0.0",
+  "description": "A mini client-side online voting system using HTML, vanilla JavaScript, and Tailwind CSS (via CDN). Data is persisted using localStorage.",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "open": "live-server"
+  },
+  "keywords": [
+    "voting",
+    "html",
+    "javascript",
+    "tailwind",
+    "mini-project"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
